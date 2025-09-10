@@ -1,3 +1,4 @@
+us
 # Hockey Betting Analysis & Martingale Simulation
 
 ## Project Overview
